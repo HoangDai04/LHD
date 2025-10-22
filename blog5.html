@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+      Bài viết Blog 5 - Làm việc với Mảng và Danh sách (Array, ArrayList) trong
+      Java
+    </title>
+    <meta
+      name="description"
+      content="Hướng dẫn sử dụng mảng (Array) và danh sách (ArrayList) trong Java: cách khai báo, truy cập, duyệt phần tử, thêm, xóa và so sánh ưu nhược điểm."
+    />
+    <meta
+      name="keywords"
+      content="Java, Array, ArrayList, danh sách, mảng, lập trình Java, Java cơ bản"
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="portfolio-details-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+      <div
+        class="container-fluid container-xl d-flex align-items-center justify-content-between"
+      >
+        <a href="blog5.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">LHD Blog</h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html#hero">Trang chủ</a></li>
+            <li><a href="index.html#about">Giới thiệu</a></li>
+            <li><a href="index.html#blog" class="active">Blog</a></li>
+            <li><a href="index.html#portfolio">Dự án</a></li>
+            <li><a href="index.html#contact">Liên hệ</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="page-title">
+        <div class="breadcrumbs">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item">
+                <a href="#"><i class="bi bi-house"></i> Trang chủ</a>
+              </li>
+              <li class="breadcrumb-item"><a href="#">Blog</a></li>
+              <li class="breadcrumb-item active current">Bài viết Blog 5</li>
+            </ol>
+          </nav>
+        </div>
+        <div class="title-wrapper">
+          <h1>
+            Bài viết Blog 5: Làm việc với Mảng và Danh sách (Array, ArrayList)
+            trong Java
+          </h1>
+          <p>
+            Bài viết này giúp bạn nắm vững cách sử dụng mảng và danh sách trong
+            Java – hai cấu trúc dữ liệu quan trọng dùng để lưu trữ và xử lý
+            nhiều phần tử cùng lúc.
+          </p>
+        </div>
+      </div>
+
+      <section id="blog-details" class="section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-intro">
+            <div class="intro-content">
+              <div class="project-meta">
+                <span class="project-type">Lập trình Java</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h2 class="project-title">1. Mảng (Array) trong Java</h2>
+              <p>
+                Mảng là một tập hợp các phần tử có cùng kiểu dữ liệu, được lưu
+                trữ trong bộ nhớ liên tiếp. Mỗi phần tử có thể được truy cập
+                thông qua chỉ số (index) bắt đầu từ 0.
+              </p>
+              <pre><code>
+public class Arraygmail {
+    public static void main(String[] args) {
+        int[] numbers = {10, 20, 30, 40, 50};
+        
+        System.out.println("Các phần tử trong mảng:");
+        for (int i = 0; i < numbers.length; i++) {
+            System.out.println("Phần tử " + i + ": " + numbers[i]);
+        }
+    }
+}
+              </code></pre>
+              <p>
+                Mảng có kích thước cố định – bạn không thể thêm hoặc xóa phần tử
+                sau khi tạo. Khi cần linh hoạt hơn, hãy sử dụng
+                <strong>ArrayList</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-showcase" data-aos="fade-up" data-aos-delay="150">
+            <div class="swiper init-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="assets/img/blogs/java-array.jpg"
+                    alt="Mảng và ArrayList trong Java"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="project-details-grid mt-4">
+            <div class="row">
+              <div class="col-lg-8">
+                <h3>2. Danh sách (ArrayList) trong Java</h3>
+                <p>
+                  <code>ArrayList</code> là một lớp trong gói
+                  <code>java.util</code> cho phép tạo danh sách động có thể
+                  thêm, xóa, và thay đổi kích thước linh hoạt.
+                </p>
+                <pre><code>
+import java.util.ArrayList;
+
+public class ArrayListgmail {
+    public static void main(String[] args) {
+        ArrayList&lt;String&gt; names = new ArrayList&lt;&gt;();
+        names.add("Đại");
+        names.add("Hoàng");
+        names.add("Lê");
+        
+        System.out.println("Danh sách ban đầu: " + names);
+        
+        names.remove("Hoàng");
+        names.add("Minh");
+        
+        System.out.println("Sau khi thay đổi: " + names);
+        
+        for (String name : names) {
+            System.out.println("Tên: " + name);
+        }
+    }
+}
+                </code></pre>
+
+                <h3>3. So sánh Array và ArrayList</h3>
+                <ul>
+                  <li>
+                    <strong>Array:</strong> Kích thước cố định, tốc độ truy cập
+                    nhanh hơn.
+                  </li>
+                  <li>
+                    <strong>ArrayList:</strong> Linh hoạt, dễ thêm và xóa phần
+                    tử.
+                  </li>
+                  <li>
+                    Array có thể lưu giá trị kiểu nguyên thủy, trong khi
+                    ArrayList chỉ lưu đối tượng (object).
+                  </li>
+                </ul>
+
+                <h3>4. Khi nào nên dùng?</h3>
+                <p>
+                  - Dùng <strong>Array</strong> khi kích thước dữ liệu cố định
+                  và cần hiệu suất cao.<br />
+                  - Dùng <strong>ArrayList</strong> khi cần thao tác dữ liệu
+                  linh hoạt và tiện lợi hơn.
+                </p>
+
+                <h3>Kết luận</h3>
+                <p>
+                  Hiểu rõ sự khác biệt giữa Array và ArrayList giúp bạn tối ưu
+                  hóa chương trình và chọn đúng cấu trúc dữ liệu phù hợp với
+                  từng bài toán.
+                </p>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="project-info">
+                  <div class="info-block">
+                    <div class="info-label">Tác giả</div>
+                    <div class="info-value">Lê Hoàng Đại</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Chủ đề</div>
+                    <div class="info-value">Array & ArrayList trong Java</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Ngày đăng</div>
+                    <div class="info-value">10/10/2025</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Thẻ</div>
+                    <div class="info-value">
+                      #Java #Array #ArrayList #List #Collection
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technologies-used mt-5">
+            <h2>Tài nguyên học Array và ArrayList trong Java</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://www.w3schools.com/java/java_arrays.asp"
+                  target="_blank"
+                  >W3Schools – Java Arrays</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.geeksforgeeks.org/arraylist-in-java/"
+                  target="_blank"
+                  >GeeksforGeeks – ArrayList in Java</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html"
+                  target="_blank"
+                  >Oracle Docs – ArrayList Class</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="project-navigation"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="nav-container">
+              <a href="blog4.html" class="nav-item prev">
+                <span class="nav-label">Bài viết trước</span>
+                <span class="nav-title"
+                  >Lập trình hướng đối tượng trong Java</span
+                >
+              </a>
+              <a href="index.html#blog" class="nav-item center">
+                <i class="bi bi-grid"></i>
+                <span>Xem tất cả bài viết</span>
+              </a>
+              <a href="blog6.html" class="nav-item next">
+                <span class="nav-label">Bài viết tiếp theo</span>
+                <span class="nav-title"
+                  >Làm quen với JavaScript và cú pháp cơ bản</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-5 col-md-12 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">LHD Blog</span>
+            </a>
+            <p>
+              Blog chia sẻ kiến thức về lập trình Java và JavaScript dành cho
+              sinh viên yêu thích công nghệ.
+            </p>
+            <div class="social-links d-flex mt-4">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-github"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Liên kết</h4>
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="index.html#about">Giới thiệu</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-lg-3 col-md-12 footer-contact text-center text-md-start"
+          >
+            <h4>Liên hệ</h4>
+            <p>TP. Hồ Chí Minh, Việt Nam</p>
+            <p><strong>Email:</strong> <span>lehoangdai@gmail.com</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="container copyright text-center mt-4">
+        <p>
+          © <strong class="sitename">LHD Blog</strong> - Chia sẻ kiến thức lập
+          trình. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+    >
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

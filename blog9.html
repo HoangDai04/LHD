@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+      Bài viết Blog 9 - Ứng dụng nhỏ: Form tính toán bằng JavaScript
+    </title>
+    <meta
+      name="description"
+      content="Tạo ứng dụng web nhỏ sử dụng JavaScript để tính toán hai số, rèn luyện kỹ năng thao tác DOM và xử lý sự kiện."
+    />
+    <meta
+      name="keywords"
+      content="JavaScript, DOM, Event, Calculator, Form, Ứng dụng nhỏ, HTML, CSS"
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="portfolio-details-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+      <div
+        class="container-fluid container-xl d-flex align-items-center justify-content-between"
+      >
+        <a href="blog9.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">LHD Blog</h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html#hero">Trang chủ</a></li>
+            <li><a href="index.html#about">Giới thiệu</a></li>
+            <li><a href="index.html#blog" class="active">Blog</a></li>
+            <li><a href="index.html#portfolio">Dự án</a></li>
+            <li><a href="index.html#contact">Liên hệ</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="page-title">
+        <div class="breadcrumbs">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item">
+                <a href="#"><i class="bi bi-house"></i> Trang chủ</a>
+              </li>
+              <li class="breadcrumb-item"><a href="#">Blog</a></li>
+              <li class="breadcrumb-item active current">Bài viết Blog 9</li>
+            </ol>
+          </nav>
+        </div>
+        <div class="title-wrapper">
+          <h1>
+            Bài viết Blog 9: Ứng dụng nhỏ – Form tính toán bằng JavaScript
+          </h1>
+          <p>
+            Trong bài này, chúng ta sẽ thực hành tạo một ứng dụng nhỏ dùng
+            JavaScript để thực hiện các phép tính cơ bản (cộng, trừ, nhân, chia)
+            ngay trên trình duyệt.
+          </p>
+        </div>
+      </div>
+
+      <section id="blog-details" class="section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-intro">
+            <div class="intro-content">
+              <div class="project-meta">
+                <span class="project-type">Lập trình JavaScript</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h2 class="project-title">Tạo Form tính toán đơn giản</h2>
+              <p>
+                Ứng dụng này giúp người dùng nhập hai số và chọn phép tính.
+                JavaScript sẽ xử lý sự kiện khi người dùng nhấn nút và hiển thị
+                kết quả ngay trên trang web.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-showcase" data-aos="fade-up" data-aos-delay="150">
+            <div class="swiper init-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="assets/img/blogs/javascript-calculator.jpg"
+                    alt="Ứng dụng tính toán bằng JavaScript"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="project-details-grid mt-4">
+            <div class="row">
+              <div class="col-lg-8">
+                <h3>1. Giao diện HTML</h3>
+                <p>
+                  Đầu tiên, ta tạo một form nhập liệu gồm hai ô số và một menu
+                  chọn phép tính:
+                </p>
+
+                <pre><code>
+&lt;div class="calculator"&gt;
+  &lt;h2&gt;Máy tính đơn giản&lt;/h2&gt;
+  &lt;input type="number" id="num1" placeholder="Nhập số thứ nhất"&gt;
+  &lt;input type="number" id="num2" placeholder="Nhập số thứ hai"&gt;
+  
+  &lt;select id="operator"&gt;
+    &lt;option value="add"&gt;Cộng (+)&lt;/option&gt;
+    &lt;option value="sub"&gt;Trừ (-)&lt;/option&gt;
+    &lt;option value="mul"&gt;Nhân (×)&lt;/option&gt;
+    &lt;option value="div"&gt;Chia (÷)&lt;/option&gt;
+  &lt;/select&gt;
+  
+  &lt;button id="calculate"&gt;Tính toán&lt;/button&gt;
+  &lt;h3 id="result"&gt;Kết quả: &lt;/h3&gt;
+&lt;/div&gt;
+                </code></pre>
+
+                <h3>2. Xử lý logic bằng JavaScript</h3>
+                <p>
+                  Khi người dùng bấm nút “Tính toán”, ta lấy giá trị từ các ô
+                  input và thực hiện phép tính tương ứng.
+                </p>
+
+                <pre><code>
+&lt;script&gt;
+  let btn = document.getElementById("calculate");
+  btn.addEventListener("click", function() {
+    let a = parseFloat(document.getElementById("num1").value);
+    let b = parseFloat(document.getElementById("num2").value);
+    let op = document.getElementById("operator").value;
+    let result = 0;
+
+    if (isNaN(a) || isNaN(b)) {
+      alert("Vui lòng nhập đầy đủ hai số!");
+      return;
+    }
+
+    switch (op) {
+      case "add": result = a + b; break;
+      case "sub": result = a - b; break;
+      case "mul": result = a * b; break;
+      case "div":
+        result = b !== 0 ? a / b : "Không thể chia cho 0!";
+        break;
+    }
+
+    document.getElementById("result").textContent = "Kết quả: " + result;
+  });
+&lt;/script&gt;
+                </code></pre>
+
+                <h3>3. Trang trí bằng CSS (tuỳ chọn)</h3>
+                <pre><code>
+.calculator {
+  max-width: 300px;
+  margin: 20px auto;
+  text-align: center;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+.calculator input, select, button {
+  width: 90%;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.calculator button {
+  background: #007bff;
+  color: white;
+  border: none;
+}
+                </code></pre>
+
+                <p>
+                  Sau khi hoàn thành, bạn đã có một form tính toán nhỏ, có thể
+                  chạy trực tiếp trên trình duyệt mà không cần backend.
+                </p>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="project-info">
+                  <div class="info-block">
+                    <div class="info-label">Tác giả</div>
+                    <div class="info-value">Lê Hoàng Đại</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Chủ đề</div>
+                    <div class="info-value">Ứng dụng JavaScript cơ bản</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Ngày đăng</div>
+                    <div class="info-value">12/10/2025</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Thẻ</div>
+                    <div class="info-value">
+                      #JavaScript #DOM #Form #Event #Calculator
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technologies-used mt-5">
+            <h2>Tài nguyên tham khảo</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://www.w3schools.com/js/js_htmldom_events.asp"
+                  target="_blank"
+                >
+                  W3Schools – JavaScript Events
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_and_retrieving_form_data"
+                  target="_blank"
+                >
+                  MDN – Forms & Event Handling
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.freecodecamp.org/news/javascript-projects-for-beginners/"
+                  target="_blank"
+                >
+                  FreeCodeCamp – JavaScript Projects for Beginners
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="project-navigation"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="nav-container">
+              <a href="blog8.html" class="nav-item prev">
+                <span class="nav-label">Bài viết trước</span>
+                <span class="nav-title"
+                  >Làm việc với DOM và sự kiện trong JavaScript</span
+                >
+              </a>
+              <a href="index.html#blog" class="nav-item center">
+                <i class="bi bi-grid"></i>
+                <span>Xem tất cả bài viết</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-5 col-md-12 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">LHD Blog</span>
+            </a>
+            <p>
+              Blog chia sẻ kiến thức về lập trình Java và JavaScript dành cho
+              sinh viên yêu thích công nghệ.
+            </p>
+            <div class="social-links d-flex mt-4">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-github"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Liên kết</h4>
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="index.html#about">Giới thiệu</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-lg-3 col-md-12 footer-contact text-center text-md-start"
+          >
+            <h4>Liên hệ</h4>
+            <p>TP. Hồ Chí Minh, Việt Nam</p>
+            <p><strong>Email:</strong> <span>lehoangdai@gmail.com</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="container copyright text-center mt-4">
+        <p>
+          © <strong class="sitename">LHD Blog</strong> - Chia sẻ kiến thức lập
+          trình. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+    >
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

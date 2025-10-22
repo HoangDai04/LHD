@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bài viết Blog 4 - Lập trình hướng đối tượng (OOP) trong Java</title>
+    <meta
+      name="description"
+      content="Tìm hiểu khái niệm lập trình hướng đối tượng trong Java, bao gồm lớp, đối tượng, kế thừa, đa hình và đóng gói."
+    />
+    <meta
+      name="keywords"
+      content="Java, OOP, hướng đối tượng, class, object, kế thừa, đa hình, đóng gói, lập trình Java"
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="portfolio-details-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+      <div
+        class="container-fluid container-xl d-flex align-items-center justify-content-between"
+      >
+        <a href="blog4.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">LHD Blog</h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html#hero">Trang chủ</a></li>
+            <li><a href="index.html#about">Giới thiệu</a></li>
+            <li><a href="index.html#blog" class="active">Blog</a></li>
+            <li><a href="index.html#portfolio">Dự án</a></li>
+            <li><a href="index.html#contact">Liên hệ</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="page-title">
+        <div class="breadcrumbs">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item">
+                <a href="#"><i class="bi bi-house"></i> Trang chủ</a>
+              </li>
+              <li class="breadcrumb-item"><a href="#">Blog</a></li>
+              <li class="breadcrumb-item active current">Bài viết Blog 4</li>
+            </ol>
+          </nav>
+        </div>
+        <div class="title-wrapper">
+          <h1>Bài viết Blog 4: Lập trình hướng đối tượng (OOP) trong Java</h1>
+          <p>
+            Bài viết này giúp bạn hiểu rõ 4 nguyên lý cơ bản của OOP trong Java:
+            đóng gói, kế thừa, đa hình và trừu tượng – nền tảng của lập trình
+            hiện đại.
+          </p>
+        </div>
+      </div>
+
+      <section id="blog-details" class="section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-intro">
+            <div class="intro-content">
+              <div class="project-meta">
+                <span class="project-type">Lập trình Java</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h2 class="project-title">
+                Khái niệm về Lập trình Hướng đối tượng (OOP)
+              </h2>
+              <p>
+                Lập trình hướng đối tượng (Object-Oriented Programming – OOP) là
+                phương pháp xây dựng phần mềm dựa trên các
+                <strong>đối tượng</strong>, kết hợp dữ liệu (thuộc tính) và hành
+                vi (phương thức) lại với nhau. Java là một trong những ngôn ngữ
+                tiêu biểu hỗ trợ OOP hoàn chỉnh.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-showcase" data-aos="fade-up" data-aos-delay="150">
+            <div class="swiper init-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="assets/img/blogs/java-oop.jpg"
+                    alt="Lập trình hướng đối tượng trong Java"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="project-details-grid mt-4">
+            <div class="row">
+              <div class="col-lg-8">
+                <h3>1. Lớp (Class) và Đối tượng (Object)</h3>
+                <p>
+                  Một <strong>class</strong> là khuôn mẫu để tạo ra các
+                  <strong>object</strong>. Đối tượng chứa dữ liệu và hành vi cụ
+                  thể của class đó.
+                </p>
+                <pre><code>
+class Student {
+    String name;
+    int age;
+
+    void displayInfo() {
+        System.out.println("Tên: " + name + ", Tuổi: " + age);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Student s1 = new Student();
+        s1.name = "Hoàng Đại";
+        s1.age = 21;
+        s1.displayInfo();
+    }
+}
+              </code></pre>
+
+                <h3>2. Đóng gói (Encapsulation)</h3>
+                <p>
+                  Đóng gói giúp ẩn thông tin bên trong đối tượng và chỉ cho phép
+                  truy cập thông qua các phương thức công khai.
+                </p>
+                <pre><code>
+class Account {
+    private double balance;
+
+    public void deposit(double amount) {
+        balance += amount;
+    }
+
+    public double getBalance() {
+        return balance;
+    }
+}
+              </code></pre>
+
+                <h3>3. Kế thừa (Inheritance)</h3>
+                <p>
+                  Kế thừa cho phép một lớp con kế thừa thuộc tính và phương thức
+                  của lớp cha, giúp tái sử dụng mã nguồn.
+                </p>
+                <pre><code>
+class Animal {
+    void sound() {
+        System.out.println("Động vật phát ra âm thanh");
+    }
+}
+
+class Dog extends Animal {
+    void sound() {
+        System.out.println("Gâu gâu!");
+    }
+}
+              </code></pre>
+
+                <h3>4. Đa hình (Polymorphism)</h3>
+                <p>
+                  Đa hình cho phép cùng một phương thức nhưng có cách thực thi
+                  khác nhau tùy thuộc vào đối tượng.
+                </p>
+                <pre><code>
+Animal a1 = new Animal();
+Animal a2 = new Dog();
+a1.sound(); // Động vật phát ra âm thanh
+a2.sound(); // Gâu gâu!
+              </code></pre>
+
+                <h3>5. Trừu tượng (Abstraction)</h3>
+                <p>
+                  Trừu tượng hóa là ẩn chi tiết cài đặt, chỉ cung cấp giao diện
+                  cần thiết.
+                </p>
+                <pre><code>
+abstract class Shape {
+    abstract void draw();
+}
+
+class Circle extends Shape {
+    void draw() {
+        System.out.println("Vẽ hình tròn");
+    }
+}
+              </code></pre>
+
+                <p>
+                  OOP giúp chương trình rõ ràng, dễ mở rộng, dễ bảo trì và tăng
+                  tính tái sử dụng mã nguồn.
+                </p>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="project-info">
+                  <div class="info-block">
+                    <div class="info-label">Tác giả</div>
+                    <div class="info-value">Lê Hoàng Đại</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Chủ đề</div>
+                    <div class="info-value">OOP trong Java</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Ngày đăng</div>
+                    <div class="info-value">5/10/2025</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Thẻ</div>
+                    <div class="info-value">
+                      #Java #OOP #Class #Object #Inheritance #Polymorphism
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technologies-used mt-5">
+            <h2>Tài nguyên học OOP trong Java</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://www.w3schools.com/java/java_oop.asp"
+                  target="_blank"
+                  >W3Schools – Java OOP</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://docs.oracle.com/javase/tutorial/java/concepts/"
+                  target="_blank"
+                  >Oracle – Java OOP Concepts</a
+                >
+              </li>
+              <li>Khóa học Java trên GeeksforGeeks, Codecademy</li>
+            </ul>
+          </div>
+
+          <div
+            class="project-navigation"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="nav-container">
+              <a href="blog3.html" class="nav-item prev">
+                <span class="nav-label">Bài viết trước</span>
+                <span class="nav-title">Cấu trúc điều khiển trong Java</span>
+              </a>
+              <a href="index.html#blog" class="nav-item center">
+                <i class="bi bi-grid"></i>
+                <span>Xem tất cả bài viết</span>
+              </a>
+              <a href="blog5.html" class="nav-item next">
+                <span class="nav-label">Bài viết tiếp theo</span>
+                <span class="nav-title">Làm việc với Mảng và Danh sách</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-5 col-md-12 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">LHD Blog</span>
+            </a>
+            <p>
+              Blog chia sẻ kiến thức về lập trình Java và JavaScript dành cho
+              sinh viên yêu thích công nghệ.
+            </p>
+            <div class="social-links d-flex mt-4">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-github"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Liên kết</h4>
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="index.html#about">Giới thiệu</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-lg-3 col-md-12 footer-contact text-center text-md-start"
+          >
+            <h4>Liên hệ</h4>
+            <p>TP. Hồ Chí Minh, Việt Nam</p>
+            <p><strong>Email:</strong> <span>lehoangdai@gmail.com</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="container copyright text-center mt-4">
+        <p>
+          © <strong class="sitename">LHD Blog</strong> - Chia sẻ kiến thức lập
+          trình. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+    >
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

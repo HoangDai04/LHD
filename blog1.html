@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+      Bài viết Blog 1 - Giới thiệu ngôn ngữ Java và môi trường lập trình
+    </title>
+    <meta
+      name="description"
+      content="Tìm hiểu ngôn ngữ lập trình Java, đặc điểm, ưu điểm và các công cụ lập trình phổ biến như JDK, JRE, IDE Eclipse và IntelliJ IDEA."
+    />
+    <meta
+      name="keywords"
+      content="Java, JDK, JRE, Eclipse, IntelliJ IDEA, lập trình Java, học Java"
+    />
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="portfolio-details-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+      <div
+        class="container-fluid container-xl d-flex align-items-center justify-content-between"
+      >
+        <a href="blog1.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">LHD Blog</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html#hero">Trang chủ</a></li>
+            <li><a href="index.html#about">Giới thiệu</a></li>
+            <li><a href="index.html#blog" class="active">Blog</a></li>
+            <li><a href="index.html#portfolio">Dự án</a></li>
+            <li><a href="index.html#contact">Liên hệ</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Tiêu đề trang -->
+      <div class="page-title">
+        <div class="breadcrumbs">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item">
+                <a href="#"><i class="bi bi-house"></i> Trang chủ</a>
+              </li>
+              <li class="breadcrumb-item"><a href="#">Blog</a></li>
+              <li class="breadcrumb-item active current">Bài viết Blog 1</li>
+            </ol>
+          </nav>
+        </div>
+
+        <div class="title-wrapper">
+          <h1>
+            Bài viết Blog 1: Giới thiệu ngôn ngữ Java và môi trường lập trình
+          </h1>
+          <p>
+            Bài viết này giúp bạn làm quen với ngôn ngữ lập trình Java – nền
+            tảng phổ biến và mạnh mẽ được sử dụng trong hầu hết các hệ thống
+            phần mềm doanh nghiệp, ứng dụng Android và web.
+          </p>
+        </div>
+      </div>
+
+      <!-- Nội dung blog -->
+      <section id="blog-details" class="section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-intro">
+            <div class="intro-content">
+              <div class="project-meta">
+                <span class="project-type">Lập trình Java</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h2 class="project-title">
+                Tổng quan về Java và môi trường phát triển
+              </h2>
+              <p>
+                Java là ngôn ngữ lập trình hướng đối tượng được phát triển bởi
+                Sun Microsystems (nay thuộc Oracle). Nhờ tính di động cao
+                ("Write Once, Run Anywhere"), Java có thể chạy trên nhiều nền
+                tảng khác nhau mà không cần sửa đổi mã nguồn.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-showcase" data-aos="fade-up" data-aos-delay="150">
+            <div class="swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "autoplay": { "delay": 4000 },
+                  "speed": 800,
+                  "slidesPerView": 1,
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "clickable": true
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="assets/img/blogs/java-intro.jpg"
+                    alt="Giới thiệu ngôn ngữ Java"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="project-details-grid mt-4">
+            <div class="row">
+              <div class="col-lg-8">
+                <h3>1. Đặc điểm của ngôn ngữ Java</h3>
+                <ul>
+                  <li>Ngôn ngữ hướng đối tượng (Object-Oriented).</li>
+                  <li>
+                    Độc lập nền tảng – chạy được trên mọi hệ điều hành có Java
+                    Virtual Machine (JVM).
+                  </li>
+                  <li>Bảo mật và ổn định cao.</li>
+                  <li>
+                    Hỗ trợ thư viện phong phú cho nhiều lĩnh vực khác nhau.
+                  </li>
+                </ul>
+
+                <h3>2. Cấu trúc cơ bản của chương trình Java</h3>
+                <pre class="pre-border"><code>
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Xin chào, Java!");
+    }
+}
+                </code></pre>
+                <p>
+                  Trong đó, <code>public static void main()</code> là điểm bắt
+                  đầu của mọi chương trình Java.
+                </p>
+
+                <h3>3. Môi trường lập trình Java</h3>
+                <p>
+                  Để bắt đầu lập trình với Java, bạn cần cài đặt các công cụ
+                  sau:
+                </p>
+                <ul>
+                  <li>
+                    <strong>JDK (Java Development Kit):</strong> Gồm trình biên
+                    dịch (javac), JVM và các thư viện hỗ trợ.
+                  </li>
+                  <li>
+                    <strong>JRE (Java Runtime Environment):</strong> Dùng để
+                    chạy ứng dụng Java.
+                  </li>
+                  <li>
+                    <strong>IDE phổ biến:</strong> Eclipse, IntelliJ IDEA,
+                    NetBeans – hỗ trợ viết, biên dịch và gỡ lỗi nhanh chóng.
+                  </li>
+                </ul>
+
+                <h3>4. Ứng dụng của Java trong thực tế</h3>
+                <p>Java được ứng dụng rộng rãi trong:</p>
+                <ul>
+                  <li>Phát triển ứng dụng web (Spring Boot, JSP).</li>
+                  <li>Phát triển ứng dụng di động Android.</li>
+                  <li>Xây dựng hệ thống backend cho doanh nghiệp.</li>
+                  <li>Lập trình thiết bị nhúng và IoT.</li>
+                </ul>
+
+                <p>
+                  Hiểu rõ nền tảng và công cụ lập trình Java là bước khởi đầu
+                  quan trọng để bạn tiến xa hơn trong hành trình trở thành lập
+                  trình viên chuyên nghiệp.
+                </p>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="project-info">
+                  <div class="info-block">
+                    <div class="info-label">Tác giả</div>
+                    <div class="info-value">Lê Hoàng Đại</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Chủ đề</div>
+                    <div class="info-value">Giới thiệu Java</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Ngày đăng</div>
+                    <div class="info-value">2/10/2025</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Thẻ</div>
+                    <div class="info-value">#Java #JDK #Eclipse #Lập_trình</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technologies-used mt-5">
+            <h2>Công cụ và tài nguyên học Java</h2>
+            <ul>
+              <li>JDK 21 (phiên bản mới nhất của Oracle)</li>
+              <li>Eclipse IDE hoặc IntelliJ IDEA Community</li>
+              <li>
+                Tài liệu chính thức:
+                <a href="https://docs.oracle.com/en/java/" target="_blank"
+                  >docs.oracle.com</a
+                >
+              </li>
+              <li>
+                Trang học trực tuyến: W3Schools, GeeksforGeeks, JavaTPoint
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="project-navigation"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="nav-container">
+              <a href="#" class="nav-item prev disabled">
+                <span class="nav-label">Bài viết trước</span>
+                <span class="nav-title">Không có</span>
+              </a>
+              <a href="index.html#blog" class="nav-item center">
+                <i class="bi bi-grid"></i>
+                <span>Xem tất cả bài viết</span>
+              </a>
+              <a href="blog2.html" class="nav-item next">
+                <span class="nav-label">Bài viết tiếp theo</span>
+                <span class="nav-title"
+                  >Cấu trúc và cú pháp cơ bản trong Java</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-5 col-md-12 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">LHD Blog</span>
+            </a>
+            <p>
+              Blog chia sẻ kiến thức về lập trình Java và JavaScript dành cho
+              sinh viên yêu thích công nghệ.
+            </p>
+            <div class="social-links d-flex mt-4">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-github"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Liên kết</h4>
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="index.html#about">Giới thiệu</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-12 footer-contact text-center text-md-start"
+          >
+            <h4>Liên hệ</h4>
+            <p>TP. Hồ Chí Minh, Việt Nam</p>
+            <p><strong>Email:</strong> <span>lehoangdai@gmail.com</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container copyright text-center mt-4">
+        <p>
+          © <strong class="sitename">LHD Blog</strong> - Chia sẻ kiến thức lập
+          trình. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+    >
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

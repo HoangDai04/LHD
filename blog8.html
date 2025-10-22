@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+      Bài viết Blog 8 - Làm việc với DOM và sự kiện trong JavaScript
+    </title>
+    <meta
+      name="description"
+      content="Tìm hiểu cách thao tác với DOM, thay đổi nội dung HTML bằng JavaScript và xử lý các sự kiện người dùng."
+    />
+    <meta
+      name="keywords"
+      content="JavaScript, DOM, Event, sự kiện, document, querySelector, addEventListener"
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="portfolio-details-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+      <div
+        class="container-fluid container-xl d-flex align-items-center justify-content-between"
+      >
+        <a href="blog8.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">LHD Blog</h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html#hero">Trang chủ</a></li>
+            <li><a href="index.html#about">Giới thiệu</a></li>
+            <li><a href="index.html#blog" class="active">Blog</a></li>
+            <li><a href="index.html#portfolio">Dự án</a></li>
+            <li><a href="index.html#contact">Liên hệ</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="page-title">
+        <div class="breadcrumbs">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item">
+                <a href="#"><i class="bi bi-house"></i> Trang chủ</a>
+              </li>
+              <li class="breadcrumb-item"><a href="#">Blog</a></li>
+              <li class="breadcrumb-item active current">Bài viết Blog 8</li>
+            </ol>
+          </nav>
+        </div>
+        <div class="title-wrapper">
+          <h1>Bài viết Blog 8: Làm việc với DOM và sự kiện trong JavaScript</h1>
+          <p>
+            DOM cho phép JavaScript truy cập và thay đổi nội dung trang web. Bài
+            viết này giúp bạn hiểu cách thao tác phần tử HTML và xử lý các sự
+            kiện tương tác.
+          </p>
+        </div>
+      </div>
+
+      <section id="blog-details" class="section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-intro">
+            <div class="intro-content">
+              <div class="project-meta">
+                <span class="project-type">Lập trình JavaScript</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h2 class="project-title">
+                Làm việc với Document Object Model (DOM) và sự kiện
+              </h2>
+              <p>
+                DOM (Document Object Model) là cấu trúc dạng cây biểu diễn toàn
+                bộ nội dung HTML. Thông qua DOM, ta có thể thêm, sửa, xóa nội
+                dung hoặc thay đổi CSS bằng JavaScript.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-showcase" data-aos="fade-up" data-aos-delay="150">
+            <div class="swiper init-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="assets/img/blogs/javascript-dom.jpg"
+                    alt="Làm việc với DOM và sự kiện"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="project-details-grid mt-4">
+            <div class="row">
+              <div class="col-lg-8">
+                <h3>1. Truy cập phần tử DOM</h3>
+                <p>
+                  JavaScript cung cấp nhiều cách để chọn phần tử HTML từ DOM:
+                </p>
+                <pre><code>
+let title = document.getElementById("title");
+let items = document.getElementsByClassName("item");
+let button = document.querySelector(".btn");
+                </code></pre>
+
+                <p>
+                  Sau khi chọn được phần tử, ta có thể thay đổi nội dung hoặc
+                  thuộc tính của nó.
+                </p>
+
+                <pre><code>
+title.textContent = "Xin chào DOM!";
+button.style.backgroundColor = "blue";
+                </code></pre>
+
+                <h3>2. Thêm và xóa phần tử</h3>
+                <pre><code>
+let newItem = document.createElement("li");
+newItem.textContent = "Mục mới";
+document.querySelector("ul").appendChild(newItem);
+                </code></pre>
+
+                <p>
+                  Để xóa phần tử, ta dùng:
+                  <code>element.remove()</code> hoặc
+                  <code>parent.removeChild(element)</code>.
+                </p>
+
+                <h3>3. Xử lý sự kiện (Event Handling)</h3>
+                <p>
+                  Sự kiện là các hành động của người dùng như click chuột, nhập
+                  liệu, rê chuột, v.v. Ta có thể gắn hàm xử lý bằng
+                  <code>addEventListener()</code>.
+                </p>
+
+                <pre><code>
+let btn = document.querySelector("#myBtn");
+btn.addEventListener("click", function() {
+  alert("Bạn đã bấm nút!");
+});
+                </code></pre>
+
+                <p>
+                  Ngoài sự kiện click, ta có thể dùng các sự kiện khác như:
+                  <code>mouseover</code>, <code>keydown</code>,
+                  <code>submit</code>...
+                </p>
+
+                <h3>4. Ví dụ thực tế: Thay đổi màu nền khi bấm nút</h3>
+                <pre><code>
+&lt;button id="changeColor"&gt;Đổi màu nền&lt;/button&gt;
+
+&lt;script&gt;
+  let btn = document.getElementById("changeColor");
+  btn.addEventListener("click", function() {
+    document.body.style.backgroundColor = "lightgreen";
+  });
+&lt;/script&gt;
+                </code></pre>
+
+                <p>
+                  Đây là ví dụ đơn giản thể hiện cách thao tác DOM và xử lý sự
+                  kiện để làm web trở nên tương tác hơn.
+                </p>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="project-info">
+                  <div class="info-block">
+                    <div class="info-label">Tác giả</div>
+                    <div class="info-value">Lê Hoàng Đại</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Chủ đề</div>
+                    <div class="info-value">DOM & Event trong JavaScript</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Ngày đăng</div>
+                    <div class="info-value">10/10/2025</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Thẻ</div>
+                    <div class="info-value">
+                      #JavaScript #DOM #Event #HTML #Interaction
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technologies-used mt-5">
+            <h2>Tài nguyên học DOM và sự kiện</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://www.w3schools.com/js/js_htmldom.asp"
+                  target="_blank"
+                  >W3Schools – JavaScript HTML DOM</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
+                  target="_blank"
+                  >MDN – DOM Documentation</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.freecodecamp.org/news/javascript-dom-manipulation-tutorial/"
+                  target="_blank"
+                  >FreeCodeCamp – DOM Manipulation Tutorial</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="project-navigation"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="nav-container">
+              <a href="blog7.html" class="nav-item prev">
+                <span class="nav-label">Bài viết trước</span>
+                <span class="nav-title"
+                  >Cấu trúc điều khiển và hàm trong JavaScript</span
+                >
+              </a>
+              <a href="index.html#blog" class="nav-item center">
+                <i class="bi bi-grid"></i>
+                <span>Xem tất cả bài viết</span>
+              </a>
+              <a href="blog9.html" class="nav-item next">
+                <span class="nav-label">Bài viết tiếp theo</span>
+                <span class="nav-title"
+                  >Ứng dụng nhỏ – Form tính toán bằng JavaScript</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-5 col-md-12 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">LHD Blog</span>
+            </a>
+            <p>
+              Blog chia sẻ kiến thức về lập trình Java và JavaScript dành cho
+              sinh viên yêu thích công nghệ.
+            </p>
+            <div class="social-links d-flex mt-4">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-github"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Liên kết</h4>
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="index.html#about">Giới thiệu</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-lg-3 col-md-12 footer-contact text-center text-md-start"
+          >
+            <h4>Liên hệ</h4>
+            <p>TP. Hồ Chí Minh, Việt Nam</p>
+            <p><strong>Email:</strong> <span>lehoangdai@gmail.com</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="container copyright text-center mt-4">
+        <p>
+          © <strong class="sitename">LHD Blog</strong> - Chia sẻ kiến thức lập
+          trình. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+    >
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

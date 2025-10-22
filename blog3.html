@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bài viết Blog 3 - Cấu trúc điều khiển và vòng lặp trong Java</title>
+    <meta
+      name="description"
+      content="Tìm hiểu các cấu trúc điều khiển và vòng lặp trong Java như if, switch, for, while, do-while. Cách sử dụng điều kiện và lặp để điều khiển luồng chương trình."
+    />
+    <meta
+      name="keywords"
+      content="Java, if else, switch, for, while, do-while, cấu trúc điều khiển, vòng lặp, lập trình Java"
+    />
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="portfolio-details-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+      <div
+        class="container-fluid container-xl d-flex align-items-center justify-content-between"
+      >
+        <a href="blog3.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">LHD Blog</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html#hero">Trang chủ</a></li>
+            <li><a href="index.html#about">Giới thiệu</a></li>
+            <li><a href="index.html#blog" class="active">Blog</a></li>
+            <li><a href="index.html#portfolio">Dự án</a></li>
+            <li><a href="index.html#contact">Liên hệ</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Tiêu đề trang -->
+      <div class="page-title">
+        <div class="breadcrumbs">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item">
+                <a href="#"><i class="bi bi-house"></i> Trang chủ</a>
+              </li>
+              <li class="breadcrumb-item"><a href="#">Blog</a></li>
+              <li class="breadcrumb-item active current">Bài viết Blog 3</li>
+            </ol>
+          </nav>
+        </div>
+
+        <div class="title-wrapper">
+          <h1>Bài viết Blog 3: Cấu trúc điều khiển và vòng lặp trong Java</h1>
+          <p>
+            Bài viết này giúp bạn hiểu rõ cách điều khiển luồng thực thi chương
+            trình trong Java thông qua các cấu trúc điều kiện (if, switch) và
+            vòng lặp (for, while, do-while).
+          </p>
+        </div>
+      </div>
+
+      <!-- Nội dung blog -->
+      <section id="blog-details" class="section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-intro">
+            <div class="intro-content">
+              <div class="project-meta">
+                <span class="project-type">Lập trình Java</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h2 class="project-title">
+                Điều khiển luồng và vòng lặp trong lập trình Java
+              </h2>
+              <p>
+                Trong Java, các cấu trúc điều khiển cho phép bạn ra quyết định
+                (if-else, switch) và lặp lại các đoạn mã nhiều lần (for, while,
+                do-while) giúp chương trình linh hoạt và hiệu quả hơn.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-showcase" data-aos="fade-up" data-aos-delay="150">
+            <div class="swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "autoplay": { "delay": 4000 },
+                  "speed": 800,
+                  "slidesPerView": 1,
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "clickable": true
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="assets/img/blogs/java-loop.jpg"
+                    alt="Cấu trúc điều khiển và vòng lặp trong Java"
+                    class="img-fluid"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="project-details-grid mt-4">
+            <div class="row">
+              <div class="col-lg-8">
+                <h3>1. Cấu trúc điều kiện trong Java</h3>
+                <p>
+                  Java hỗ trợ nhiều cách kiểm tra điều kiện để điều khiển luồng
+                  chương trình.
+                </p>
+                <pre class="pre-border"><code>
+int age = 18;
+
+if (age >= 18) {
+    System.out.println("Bạn đủ tuổi bầu cử.");
+} else {
+    System.out.println("Bạn chưa đủ tuổi bầu cử.");
+}
+                </code></pre>
+
+                <p>
+                  Ngoài ra, Java còn có cấu trúc <code>switch-case</code> khi
+                  bạn cần so sánh một biến với nhiều giá trị:
+                </p>
+
+                <pre class="pre-border"><code>
+int day = 3;
+
+switch (day) {
+    case 1:
+        System.out.println("Thứ Hai");
+        break;
+    case 2:
+        System.out.println("Thứ Ba");
+        break;
+    case 3:
+        System.out.println("Thứ Tư");
+        break;
+    default:
+        System.out.println("Không hợp lệ");
+}
+                </code></pre>
+
+                <h3>2. Cấu trúc lặp trong Java</h3>
+                <p>
+                  Các vòng lặp giúp bạn lặp lại một đoạn mã nhiều lần mà không
+                  cần viết lại.
+                </p>
+
+                <h4>Vòng lặp for</h4>
+                <pre class="pre-border"><code>
+for (int i = 1; i <= 5; i++) {
+    System.out.println("Lần lặp thứ " + i);
+}
+                </code></pre>
+
+                <h4>Vòng lặp while</h4>
+                <pre class="pre-border"><code>
+int i = 1;
+while (i <= 5) {
+    System.out.println("Giá trị i = " + i);
+    i++;
+}
+                </code></pre>
+
+                <h4>Vòng lặp do-while</h4>
+                <pre class="pre-border"><code>
+int j = 1;
+do {
+    System.out.println("Vòng lặp chạy ít nhất một lần, j = " + j);
+    j++;
+} while (j <= 3);
+                </code></pre>
+
+                <h3>3. Câu lệnh break và continue</h3>
+                <p>Hai lệnh này giúp điều khiển vòng lặp linh hoạt hơn:</p>
+                <ul>
+                  <li><code>break</code>: Thoát khỏi vòng lặp ngay lập tức.</li>
+                  <li>
+                    <code>continue</code>: Bỏ qua lần lặp hiện tại, chuyển sang
+                    vòng lặp kế tiếp.
+                  </li>
+                </ul>
+
+                <pre class="pre-border"><code>
+for (int i = 1; i <= 5; i++) {
+    if (i == 3) continue; // Bỏ qua 3
+    if (i == 5) break;    // Dừng khi i = 5
+    System.out.println(i);
+}
+                </code></pre>
+
+                <p>
+                  Việc sử dụng đúng các cấu trúc điều khiển và vòng lặp giúp
+                  chương trình của bạn logic, rõ ràng và dễ bảo trì hơn.
+                </p>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="project-info">
+                  <div class="info-block">
+                    <div class="info-label">Tác giả</div>
+                    <div class="info-value">Lê Hoàng Đại</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Chủ đề</div>
+                    <div class="info-value">
+                      Cấu trúc điều khiển và vòng lặp
+                    </div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Ngày đăng</div>
+                    <div class="info-value">4/10/2025</div>
+                  </div>
+                  <div class="info-block">
+                    <div class="info-label">Thẻ</div>
+                    <div class="info-value">
+                      #Java #if_else #for #while #switch
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technologies-used mt-5">
+            <h2>Tài nguyên học cấu trúc điều khiển Java</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://www.w3schools.com/java/java_conditions.asp"
+                  target="_blank"
+                  >W3Schools - Java Conditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.geeksforgeeks.org/decision-making-javaif-else-switch-break-continue-jump/"
+                  target="_blank"
+                  >GeeksforGeeks - Decision Making in Java</a
+                >
+              </li>
+              <li>
+                <a href="https://docs.oracle.com/en/java/" target="_blank"
+                  >Tài liệu chính thức Oracle Java</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="project-navigation"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="nav-container">
+              <a href="blog2.html" class="nav-item prev">
+                <span class="nav-label">Bài viết trước</span>
+                <span class="nav-title">Biến, kiểu dữ liệu và toán tử</span>
+              </a>
+              <a href="index.html#blog" class="nav-item center">
+                <i class="bi bi-grid"></i>
+                <span>Xem tất cả bài viết</span>
+              </a>
+              <a href="blog4.html" class="nav-item next">
+                <span class="nav-label">Bài viết tiếp theo</span>
+                <span class="nav-title"
+                  >Lập trình hướng đối tượng trong Java</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-5 col-md-12 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">LHD Blog</span>
+            </a>
+            <p>
+              Blog chia sẻ kiến thức về lập trình Java và JavaScript dành cho
+              sinh viên yêu thích công nghệ.
+            </p>
+            <div class="social-links d-flex mt-4">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-github"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Liên kết</h4>
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="index.html#about">Giới thiệu</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-12 footer-contact text-center text-md-start"
+          >
+            <h4>Liên hệ</h4>
+            <p>TP. Hồ Chí Minh, Việt Nam</p>
+            <p><strong>Email:</strong> <span>lehoangdai@gmail.com</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container copyright text-center mt-4">
+        <p>
+          © <strong class="sitename">LHD Blog</strong> - Chia sẻ kiến thức lập
+          trình. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+    >
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
